@@ -1,32 +1,18 @@
 # Portfolio — Analía Elizabeth Gomory
 
-Portfolio estático bilingüe (ES/EN), preparado para GitHub Pages.
+Portfolio profesional bilingüe (ES/EN) desarrollado con estética minimalista y glassmorphism en paleta grafito, naranja y grises, preparado para GitHub Pages.
 
-## Archivos
-- `index.html`: estructura y contenido.
-- `styles.css`: diseño responsive y paleta visual.
-- `script.js`: selector de idioma y menú móvil.
-- `assets/portrait-data-science.png`: retrato para el encabezado.
+## Estructura del proyecto
+- `index.html`: estructura semántica y contenido en español e inglés.
+- `styles.css`: sistema visual en grafito, naranja y grises con paneles glassmorphism y diseño responsive (escritorio, tablet y móvil).
+- `script.js`: alternancia de idioma (ES/EN) y navegación móvil.
+- `assets/portrait-data-science.png`: carpeta destinada a tu retrato profesional original (mantené la misma carpeta `assets/` de tu repositorio).
 
-## Probar localmente
-Abrí `index.html` en el navegador. Para una prueba más fiel, podés usar la extensión Live Server de VS Code.
+## Vista previa local en Visual Studio Code
+1. Copiá estos archivos (`index.html`, `styles.css`, `script.js`, `README.md`) en la carpeta de tu proyecto local junto a tu carpeta `assets/` original.
+2. Ejecutá `index.html` con la extensión **Live Server** en VS Code.
 
-## Publicar con GitHub Pages
-1. Creá un repositorio en tu cuenta de GitHub, por ejemplo `portfolio`.
-2. Subí el contenido de esta carpeta a la raíz del repositorio.
-3. En GitHub, entrá en **Settings → Pages**.
-4. En **Build and deployment**, elegí **Deploy from a branch**.
-5. Seleccioná la rama `main` y la carpeta `/ (root)`, y guardá.
-6. GitHub publicará el sitio en `https://TU_USUARIO.github.io/portfolio/`.
-
-Si el repositorio se llama exactamente `ElizabethGomory.github.io`, la URL será `https://ElizabethGomory.github.io/`.
-
-## Antes de publicar
-- Revisar y aprobar el texto de cada experiencia y competencia.
-- Verificar el enlace de LinkedIn y agregar los enlaces reales de cada repositorio.
-- Completar cada proyecto con capturas, README, tecnologías realmente utilizadas y contribuciones propias.
-- Preparar una versión PDF del CV y añadirla como `assets/CV-Analía-Gomory.pdf` cuando esté revisada.
-- Considerar una dirección de correo profesional y evitar publicar DNI, CUIL, fecha de nacimiento, domicilio o teléfono personal.
-
-## Criterio de honestidad
-Los estados actuales se muestran como “En desarrollo” o “Prototipo / desarrollo”. No se afirma que las aplicaciones estén terminadas ni que el proyecto PRIA cuente con un modelo predictivo final.
+## Publicar en GitHub Pages
+1. Subí estos archivos a la raíz de tu repositorio `ElizabethGomory.github.io` en la rama `main`.
+2. En GitHub, verificá en **Settings → Pages** que **Build and deployment** esté configurado en **Deploy from a branch** (`main` / `/ (root)`).
+3. El sitio quedará publicado en `https://elizabethgomory.github.io/`.

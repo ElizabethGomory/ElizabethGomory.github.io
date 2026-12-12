@@ -3,35 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio profesional de Analía Elizabeth Gomory: Data Science, análisis de datos y desarrollo frontend.">
-  <meta name="theme-color" content="#f26a21">
-  <title>Analía Elizabeth Gomory | Data Scientist & Frontend Developer</title>
+  <meta name="description" content="Portfolio profesional de Analía Elizabeth Gomory: Diseño, tecnología y análisis para transformar ideas en soluciones. Ciencia de datos, desarrollo de software, NASA Open Science, Grupos Bayesianos, Game Jams y gestión de productos.">
+  <meta name="theme-color" content="#121316">
+  <title>Analía Elizabeth Gomory | Diseño, Tecnología y Análisis</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="AEG Portfolio, inicio"><span>AEG</span><i>.</i></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
-      <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
-      <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
-      <a href="#experiencia" data-i18n="navExperience">Experiencia</a>
-      <a href="#formacion" data-i18n="navEducation">Formación</a>
-      <a href="#contacto" data-i18n="navContact">Contacto</a>
-      <button class="lang-switch" id="langToggle" type="button" aria-label="Switch language">EN</button>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+<header class="site-header">
+  <div class="site-container nav-inner">
+    <a href="#" class="brand">AEG.</a>
+    <button type="button" id="menuToggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="nav-links main-nav">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#competencias">Competencias</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
     </nav>
-  </header>
+  </div>
+</header>
 
   <main>
     <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">PORTFOLIO PROFESIONAL · SALTA, ARGENTINA</span></p>
         <h1>Analía Elizabeth<br><span>Gomory</span></h1>
-        <p class="hero-role" data-i18n="heroRole">Data Scientist <b>·</b> Frontend Developer</p>
-        <p class="hero-intro" data-i18n="heroIntro">Conecto el análisis de datos, el diseño de experiencias y el desarrollo de soluciones digitales. Me interesa transformar problemas reales en productos claros, útiles y bien construidos.</p>
+        <p class="hero-claim" data-i18n="heroClaim">Diseño, tecnología y análisis para transformar ideas en soluciones.</p>
+        <p class="hero-intro" data-i18n="heroIntro">Profesional multidisciplinaria que combina ciencia de datos, desarrollo de software, diseño y gestión de proyectos. Experiencia vinculada con NASA, Open Science, Grupos Bayesianos y competencias Game Jam.</p>
+        <div class="hero-pillars" aria-label="Áreas clave">
+          <span>NASA &amp; Open Science</span>
+          <span data-i18n="pillarBayes">Grupos Bayesianos</span>
+          <span>Game Jams</span>
+          <span data-i18n="pillarProduct">Producto &amp; Branding</span>
+        </div>
         <div class="hero-actions">
           <a class="button button-primary" href="#proyectos" data-i18n="seeProjects">Explorar proyectos <span>↗</span></a>
           <a class="button button-quiet" href="#contacto" data-i18n="contactMe">Contactarme</a>
@@ -41,141 +52,332 @@
           <span data-i18n="remoteSalta">Salta, Argentina · Remoto / Híbrido</span>
         </div>
       </div>
+
       <div class="hero-visual">
-        <div class="portrait-frame">
+        <div class="portrait-frame glass-panel">
           <img src="assets/portrait-data-science.png" alt="Retrato profesional de Analía Elizabeth Gomory">
-          <div class="portrait-label"><span class="label-mark">✳</span><span data-i18n="portraitLabel">Datos · Tecnología · Diseño</span></div>
+          <div class="portrait-caption">
+            <span class="caption-mark">✳</span>
+            <span data-i18n="portraitLabel">Ciencia de Datos · Software · Diseño · Estrategia</span>
+          </div>
         </div>
-        <div class="floating-card floating-card-top"><span class="mini-icon">⌘</span><span>Python · SQL · UI</span></div>
-        <div class="floating-card floating-card-bottom"><span class="pulse"></span><span data-i18n="building">Construyendo soluciones</span></div>
-        <div class="hero-orbit"></div>
       </div>
-      <div class="hero-index">01 / 06</div>
     </section>
 
     <section class="intro-strip">
       <div class="section-wrap strip-inner">
-        <span data-i18n="stripText">CURIOSIDAD TÉCNICA · PENSAMIENTO ANALÍTICO · SENSIBILIDAD POR EL DISEÑO</span>
-        <span class="strip-symbol">✳</span>
+        <span data-i18n="stripText">CIENCIA ABIERTA · PENSAMIENTO BAYESIANO · DESARROLLO DE PRODUCTO · DISEÑO INTEGRAL</span>
+        <span class="strip-symbol" aria-hidden="true">✳</span>
       </div>
     </section>
 
     <section class="section-wrap section-block" id="sobre-mi">
       <div class="section-heading">
-        <p class="eyebrow">01 — <span data-i18n="aboutEyebrow">PERFIL</span></p>
-        <h2 data-i18n="aboutTitle">Una mirada que integra <em>datos y desarrollo.</em></h2>
+        <h2 data-i18n="aboutTitle">Diseño, tecnología y análisis para <em>transformar ideas en soluciones.</em></h2>
       </div>
-      <div class="about-grid">
-        <div class="about-lead" data-i18n="aboutLead">Soy Técnica Superior en Ciencia de Datos y desarrolladora con especial interés en frontend, UX/UI y soluciones digitales. Mi recorrido combina formación técnica, experiencia en diseño y gestión, y aprendizaje continuo.</div>
-        <div class="about-detail">
-          <p data-i18n="aboutDetail">Disfruto comprender cómo funciona un sistema de punta a punta: desde la necesidad de quien lo utiliza y la interfaz que facilita su experiencia, hasta los datos y servicios que sostienen la aplicación. Actualmente desarrollo proyectos propios para profundizar estas capacidades y construir un portfolio demostrable.</p>
-          <div class="focus-tags"><span>Data Science</span><span>Frontend</span><span>UX / UI</span><span>Product thinking</span></div>
+      <div class="about-layout">
+        <div class="glass-panel about-card about-card-main">
+          <p class="about-lead" data-i18n="aboutLead">Soy una profesional multidisciplinaria que combina ciencia de datos, desarrollo de software, diseño y gestión de proyectos. Me interesa comprender los problemas desde distintas perspectivas, conectar información, detectar oportunidades y convertir ideas en soluciones funcionales.</p>
+          <p data-i18n="aboutBody1">Mi recorrido integra el pensamiento analítico con la creatividad: desde el análisis de datos y el desarrollo de aplicaciones hasta el diseño de experiencias digitales, videojuegos e identidades visuales.</p>
+        </div>
+        <div class="glass-panel about-card about-card-secondary">
+          <p data-i18n="aboutBody2">Participo en iniciativas de ciencia abierta, comunidades tecnológicas y espacios de creación colaborativa. Mi experiencia también incluye proyectos vinculados con NASA, Open Science, Grupos Bayesianos y distintas competencias Game Jam.</p>
+          <p data-i18n="aboutBody3">Me caracterizo por una mirada detallista, autonomía para aprender, capacidad de organización y una visión integral que conecta tecnología, negocio, diseño y creatividad.</p>
+          <div class="focus-tags">
+            <span>Data Science</span>
+            <span>NASA Open Science</span>
+            <span data-i18n="tagBayes">Grupos Bayesianos</span>
+            <span>Game Jams</span>
+            <span>Frontend &amp; UX/UI</span>
+            <span data-i18n="tagPm">Branding &amp; Product Management</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="skills-section">
+    <section class="section-alt" id="competencias">
       <div class="section-wrap section-block">
         <div class="section-heading compact">
-          <p class="eyebrow">02 — <span data-i18n="skillsEyebrow">COMPETENCIAS</span></p>
-          <h2 data-i18n="skillsTitle">Herramientas para <em>crear y analizar.</em></h2>
+          <h2 data-i18n="skillsTitle">Herramientas para <em>crear, analizar y gestionar.</em></h2>
         </div>
         <div class="skills-grid">
-          <article class="skill-card">
-            <div class="skill-number">01</div><div class="skill-icon">⌁</div>
-            <h3>Data Science & Analytics</h3>
-            <p data-i18n="dataSkills">Análisis y preparación de datos, exploración, visualización y fundamentos de Machine Learning.</p>
-            <div class="skill-list">Python <span>·</span> Pandas <span>·</span> SQL <span>·</span> scikit-learn <span>·</span> Tableau <span>·</span> Google Colab</div>
+          <article class="skill-card glass-panel">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">⌁</div>
+              <span class="skill-number">01</span>
+            </div>
+            <h3>Data Science &amp; Open Science</h3>
+            <p data-i18n="dataSkills">Análisis y preparación de datos, modelado estadístico, enfoque bayesiano, visualización y prácticas de ciencia abierta.</p>
+            <div class="skill-list">Python <span>·</span> Pandas <span>·</span> SQL <span>·</span> scikit-learn <span>·</span> Inferencia Bayesiana <span>·</span> Open Science</div>
           </article>
-          <article class="skill-card">
-            <div class="skill-number">02</div><div class="skill-icon">▤</div>
-            <h3>Frontend & Web</h3>
-            <p data-i18n="webSkills">Diseño e implementación de interfaces, estructura de aplicaciones y experiencia de usuario.</p>
-            <div class="skill-list">HTML <span>·</span> CSS <span>·</span> JavaScript <span>·</span> React <span>·</span> Next.js <span>·</span> WordPress</div>
+          <article class="skill-card glass-panel">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">▤</div>
+              <span class="skill-number">02</span>
+            </div>
+            <h3>Frontend &amp; Software</h3>
+            <p data-i18n="webSkills">Arquitectura e implementación de interfaces responsivas, aplicaciones web y desarrollo interactivo.</p>
+            <div class="skill-list">HTML <span>·</span> CSS <span>·</span> JavaScript <span>·</span> React <span>·</span> Next.js <span>·</span> Supabase <span>·</span> WordPress</div>
           </article>
-          <article class="skill-card">
-            <div class="skill-number">03</div><div class="skill-icon">✳</div>
-            <h3>UX/UI & Diseño</h3>
-            <p data-i18n="designSkills">Comunicación visual, prototipado y diseño de experiencias digitales.</p>
-            <div class="skill-list">Figma <span>·</span> Affinity <span>·</span> Adobe <span>·</span> CorelDRAW <span>·</span> Blender</div>
+          <article class="skill-card glass-panel">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">✳</div>
+              <span class="skill-number">03</span>
+            </div>
+            <h3 data-i18n="designTitle">Branding, UX/UI &amp; Videojuegos</h3>
+            <p data-i18n="designSkills">Identidad visual, sistemas gráficos, prototipado de experiencias digitales y diseño de arte y narrativa lúdica.</p>
+            <div class="skill-list">Figma <span>·</span> Affinity <span>·</span> Adobe <span>·</span> CorelDRAW <span>·</span> Blender <span>·</span> Godot</div>
           </article>
-          <article class="skill-card">
-            <div class="skill-number">04</div><div class="skill-icon">⌘</div>
-            <h3 data-i18n="toolsTitle">Herramientas & colaboración</h3>
-            <p data-i18n="toolsSkills">Entornos de desarrollo, control de versiones, documentación y trabajo colaborativo.</p>
-            <div class="skill-list">VS Code <span>·</span> Git / GitHub <span>·</span> Google Workspace <span>·</span> Godot</div>
+          <article class="skill-card glass-panel">
+            <div class="skill-top">
+              <div class="skill-icon" aria-hidden="true">⌘</div>
+              <span class="skill-number">04</span>
+            </div>
+            <h3 data-i18n="toolsTitle">Producto, Gestión &amp; Colaboración</h3>
+            <p data-i18n="toolsSkills">Planificación integral de productos, campañas de comunicación, documentación técnica y coordinación de equipos.</p>
+            <div class="skill-list">Project Management <span>·</span> Git / GitHub <span>·</span> VS Code <span>·</span> Google Workspace</div>
           </article>
         </div>
-        <p class="skills-note" data-i18n="skillsNote">Las herramientas se muestran como áreas de conocimiento; el nivel y la experiencia aplicada se detallan en cada proyecto.</p>
+        <p class="skills-note" data-i18n="skillsNote">Las herramientas se presentan como áreas de conocimiento; el alcance aplicado se detalla en cada proyecto y experiencia.</p>
       </div>
     </section>
 
     <section class="section-wrap section-block" id="proyectos">
       <div class="section-heading project-heading">
-        <div><p class="eyebrow">03 — <span data-i18n="projectsEyebrow">TRABAJO SELECCIONADO</span></p><h2 data-i18n="projectsTitle">Proyectos en los que <em>estoy trabajando.</em></h2></div>
-        <p data-i18n="projectsIntro">Una selección de iniciativas de datos y desarrollo. Cada ficha indica su estado actual y el alcance que puede verificarse.</p>
+        <div>
+          <h2 data-i18n="projectsTitle">Proyectos en los que <em>estoy trabajando.</em></h2>
+        </div>
+        <p data-i18n="projectsIntro">Una selección de iniciativas de datos, desarrollo y diseño integral. Cada ficha indica su estado actual y el alcance verificable.</p>
       </div>
+
       <div class="project-grid">
-        <article class="project-card project-featured">
-          <div class="project-art art-pria"><div class="art-top"><span>PRIA / 01</span><span>DATA SCIENCE</span></div><div class="map-grid"></div><div class="map-pin pin-one"></div><div class="map-pin pin-two"></div><div class="map-line"></div><div class="art-bottom"><span>ENVIRONMENTAL<br>RISK ANALYSIS</span><b>PRIA</b></div></div>
-          <div class="project-content"><div class="project-meta"><span class="project-category">DATA SCIENCE</span><span class="project-status status-progress" data-i18n="statusProgress">En desarrollo</span></div>
+        <article class="project-card project-featured glass-panel">
+          <div class="project-art art-pria">
+            <div class="art-top"><span>PRIA / 01</span><span>DATA SCIENCE &amp; GEOSPATIAL</span></div>
+            <div class="map-grid"></div>
+            <div class="map-pin pin-one"></div>
+            <div class="map-pin pin-two"></div>
+            <div class="map-line"></div>
+            <div class="art-bottom"><span>ENVIRONMENTAL<br>RISK ANALYSIS</span><b>PRIA</b></div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category">DATA SCIENCE</span>
+              <span class="project-status status-progress" data-i18n="statusProgress">En desarrollo</span>
+            </div>
             <h3>PRIA — Análisis Predictivo de Riesgos Ambientales</h3>
             <p data-i18n="priaDesc">Proyecto de análisis de eventos naturales e industriales en América, integrando información geoespacial, climática y satelital para explorar patrones y variables asociadas al riesgo.</p>
-            <div class="project-tags"><span>Python</span><span>Pandas</span><span>NetCDF / Raster</span><span>Geospatial</span><span>Machine Learning</span></div>
+            <div class="project-tags">
+              <span>Python</span><span>Pandas</span><span>NetCDF / Raster</span><span>Geospatial</span><span>Machine Learning</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="button button-quiet" data-i18n="viewImages" data-open-gallery="proyecto-1">Ver imágenes</button>
+            </div>
             <p class="project-footnote" data-i18n="priaFoot">Estado: investigación y desarrollo de datos y variables. No se presenta como un modelo predictivo final.</p>
           </div>
         </article>
-        <article class="project-card">
-          <div class="project-art art-bitacora"><div class="art-top"><span>APP / 02</span><span>WEB APPLICATION</span></div><div class="window-ui"><div class="window-bar"><i></i><i></i><i></i></div><div class="window-body"><div class="window-side"></div><div class="window-main"><b></b><b></b><div class="window-chart"></div><div class="window-cards"><i></i><i></i><i></i></div></div></div></div><div class="art-bottom"><span>MANAGEMENT<br>PLATFORM</span><b>BS.</b></div></div>
-          <div class="project-content"><div class="project-meta"><span class="project-category">FRONTEND / FULL STACK</span><span class="project-status status-progress" data-i18n="statusProgress">En desarrollo</span></div>
+
+        <article class="project-card glass-panel">
+          <div class="project-art art-wbl">
+            <div class="art-top"><span>BRAND &amp; PRODUCT / 02</span><span>END-TO-END</span></div>
+            <div class="wbl-showcase">
+              <div class="wbl-swatches"><i></i><i></i><i></i></div>
+              <div class="wbl-grid"><span>LOGO</span><span>UI</span><span>CAMPAIGN</span><span>PM</span></div>
+            </div>
+            <div class="art-bottom"><span>INTEGRAL BRANDING<br>&amp; FRONTEND</span><b>WBL</b></div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category" data-i18n="wblCategory">FRONTEND · BRANDING · PM</span>
+              <span class="project-status status-delivered" data-i18n="statusIntegral">Desarrollo integral</span>
+            </div>
+            <h3 data-i18n="wblTitle">WBL — Identidad, Producto Digital y Gestión</h3>
+            <p data-i18n="wblDesc">Desarrollo integral de marca y presencia digital: diseño de logotipo, sistema de iconografía, definición de paleta cromática, desarrollo frontend, campaña publicitaria y project management de punta a punta.</p>
+            <div class="project-tags">
+              <span>Frontend</span><span>Branding</span><span>Logo &amp; Iconografía</span><span>Paleta</span><span>Campaña</span><span>Project Management</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="button button-quiet" data-i18n="viewImages" data-open-gallery="proyecto-2">Ver imágenes</button>
+            </div>
+            <p class="project-footnote" data-i18n="wblFoot">Alcance: dirección visual, diseño de sistema de marca, implementación web y coordinación integral.</p>
+          </div>
+        </article>
+
+        <article class="project-card glass-panel">
+          <div class="project-art art-bitacora">
+            <div class="art-top"><span>APP / 03</span><span>WEB APPLICATION</span></div>
+            <div class="window-ui">
+              <div class="window-bar"><i></i><i></i><i></i></div>
+              <div class="window-body">
+                <div class="window-side"></div>
+                <div class="window-main"><b></b><b></b><div class="window-chart"></div><div class="window-cards"><i></i><i></i><i></i></div></div>
+              </div>
+            </div>
+            <div class="art-bottom"><span>MANAGEMENT<br>PLATFORM</span><b>BS.</b></div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category">FRONTEND / FULL STACK</span>
+              <span class="project-status status-progress" data-i18n="statusProgress">En desarrollo</span>
+            </div>
             <h3>BitácoraStudio — Bitácora de Gestión</h3>
             <p data-i18n="bitacoraDesc">Aplicación de gestión construida con Next.js y React, con integración de Supabase y exploración de persistencia, autenticación y arquitectura de datos.</p>
-            <div class="project-tags"><span>Next.js</span><span>React</span><span>Supabase</span><span>TypeScript</span></div>
+            <div class="project-tags">
+              <span>Next.js</span><span>React</span><span>Supabase</span><span>TypeScript</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="button button-quiet" data-i18n="viewImages" data-open-gallery="proyecto-3">Ver imágenes</button>
+            </div>
             <p class="project-footnote" data-i18n="bitacoraFoot">Estado: desarrollo activo; funcionalidades y backend sujetos a validación.</p>
           </div>
         </article>
-        <article class="project-card">
-          <div class="project-art art-fisio"><div class="art-top"><span>WEB / 03</span><span>PRODUCT DESIGN</span></div><div class="booking-ui"><div class="booking-head"></div><div class="booking-row"></div><div class="booking-row short"></div><div class="booking-button"></div></div><div class="art-bottom"><span>BOOKING &<br>PATIENT PORTAL</span><b>F.</b></div></div>
-          <div class="project-content"><div class="project-meta"><span class="project-category">WEB DEVELOPMENT</span><span class="project-status status-prototype" data-i18n="statusPrototype">Prototipo / desarrollo</span></div>
+
+        <article class="project-card glass-panel">
+          <div class="project-art art-fisio">
+            <div class="art-top"><span>WEB / 04</span><span>PRODUCT DESIGN</span></div>
+            <div class="booking-ui">
+              <div class="booking-head"></div>
+              <div class="booking-row"></div>
+              <div class="booking-row short"></div>
+              <div class="booking-button"></div>
+            </div>
+            <div class="art-bottom"><span>BOOKING &amp;<br>PATIENT PORTAL</span><b>F.</b></div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-category">WEB DEVELOPMENT</span>
+              <span class="project-status status-prototype" data-i18n="statusPrototype">Prototipo / desarrollo</span>
+            </div>
             <h3 data-i18n="fisioTitle">Plataforma autogestionable para fisioterapia</h3>
             <p data-i18n="fisioDesc">Concepto de plataforma para un profesional independiente: sitio público, portal de pacientes, reservas, pagos y panel profesional de gestión.</p>
-            <div class="project-tags"><span>UX / UI</span><span>Frontend</span><span>Web App</span><span>SDD</span></div>
+            <div class="project-tags">
+              <span>UX / UI</span><span>Frontend</span><span>Web App</span><span>Product Architecture</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="button button-quiet" data-i18n="viewImages" data-open-gallery="proyecto-4">Ver imágenes</button>
+            </div>
             <p class="project-footnote" data-i18n="fisioFoot">Estado: prototipo y definición progresiva de la experiencia y arquitectura.</p>
           </div>
         </article>
       </div>
-      <div class="project-disclaimer" data-i18n="projectDisclaimer">Los proyectos se irán ampliando con repositorios, capturas, documentación, decisiones técnicas y demostraciones a medida que cada entrega esté lista.</div>
+
+      <div class="project-disclaimer glass-panel" data-i18n="projectDisclaimer">Los proyectos se irán ampliando con repositorios, capturas, documentación, decisiones técnicas y demostraciones a medida que cada entrega esté lista.</div>
     </section>
 
-    <section class="experience-section" id="experiencia">
+    <section class="section-alt" id="experiencia">
       <div class="section-wrap section-block">
-        <div class="section-heading"><p class="eyebrow">04 — <span data-i18n="experienceEyebrow">TRAYECTORIA</span></p><h2 data-i18n="experienceTitle">Experiencia que aporta <em>perspectiva.</em></h2></div>
-        <div class="timeline">
-          <article class="timeline-item"><div class="timeline-date">2026</div><div><h3>Salta Game Jam</h3><p class="timeline-role" data-i18n="gamejamRole">Cofundadora · Mentora · Diseño UI y gráfico</p><p data-i18n="gamejamDesc">Participación en la organización, mentoría en arte, diseño y narrativa, y creación de materiales y programas para mentores.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">2025</div><div><h3>Global Game Jam Next & For Change</h3><p class="timeline-role" data-i18n="ggjRole">Mentoría en diseño de arte y animación</p><p data-i18n="ggjDesc">Acompañamiento y mentoría en el contexto de una competencia internacional de desarrollo de videojuegos.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">2008—2026</div><div><h3>Lizzgraph</h3><p class="timeline-role" data-i18n="lizzRole">Emprendimiento · Diseño gráfico, UX/UI y administración</p><p data-i18n="lizzDesc">Desarrollo de trabajos de diseño y comunicación visual, interfaces y tareas de gestión.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">2013—2026</div><div><h3 data-i18n="trainingJob">Capacitación en Robótica</h3><p class="timeline-role" data-i18n="trainingRole">Asistente de capacitación</p><p data-i18n="trainingDesc">Asistencia en capacitaciones en establecimientos educativos secundarios y universitarios de la provincia de Salta.</p></div></article>
-          <article class="timeline-item"><div class="timeline-date">2020</div><div><h3>Güemes Conteiner</h3><p class="timeline-role" data-i18n="guemesRole">Diseño, publicidad y marketing · Gerencia y capacitación comercial</p><p data-i18n="guemesDesc">Diseño de planos y piezas de comunicación; gerencia y capacitación del departamento de ventas.</p></div></article>
+        <div class="section-heading">
+          <h2 data-i18n="experienceTitle">Experiencia y comunidades que aportan <em>perspectiva.</em></h2>
         </div>
-        <p class="experience-note" data-i18n="experienceNote">La trayectoria anterior incluye también tareas de diseño gráfico, administración, ventas y experiencia en hotelería. Se ampliará en el CV descargable.</p>
+
+        <div class="community-highlights">
+          <article class="community-card glass-panel">
+            <span class="community-badge">NASA · OPEN SCIENCE</span>
+            <h3 data-i18n="commNasaTitle">Ciencia Abierta &amp; Colaboración Científica</h3>
+            <p data-i18n="commNasaDesc">Participación activa en iniciativas de NASA Open Science y comunidades de ciencia abierta, promoviendo flujos reproducibles, datos accesibles y colaboración interdisciplinaria.</p>
+          </article>
+          <article class="community-card glass-panel">
+            <span class="community-badge" data-i18n="commBayesBadge">ESTADÍSTICA · MODELADO</span>
+            <h3 data-i18n="commBayesTitle">Grupos Bayesianos</h3>
+            <p data-i18n="commBayesDesc">Intercambio técnico y estudio aplicado en comunidades de estadística bayesiana, análisis de incertidumbre y modelado probabilístico orientado a problemas complejos.</p>
+          </article>
+          <article class="community-card glass-panel">
+            <span class="community-badge">GAME JAMS · MENTORÍA</span>
+            <h3 data-i18n="commJamTitle">Creación Lúdica &amp; Mentoría</h3>
+            <p data-i18n="commJamDesc">Cofundación, organización y mentoría internacional en arte, diseño UI, narrativa y producción colaborativa en eventos Game Jam.</p>
+          </article>
+        </div>
+
+        <div class="timeline glass-panel">
+          <article class="timeline-item">
+            <div class="timeline-date">2026</div>
+            <div>
+              <h3>Salta Game Jam</h3>
+              <p class="timeline-role" data-i18n="gamejamRole">Cofundadora · Mentora · Diseño UI y gráfico</p>
+              <p data-i18n="gamejamDesc">Participación en la organización, mentoría en arte, diseño y narrativa, y creación de materiales y programas para mentores.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2025</div>
+            <div>
+              <h3>Global Game Jam Next &amp; For Change</h3>
+              <p class="timeline-role" data-i18n="ggjRole">Mentoría en diseño de arte y animación</p>
+              <p data-i18n="ggjDesc">Acompañamiento y mentoría en el contexto de una competencia internacional de desarrollo de videojuegos.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2008—2026</div>
+            <div>
+              <h3>Lizzgraph</h3>
+              <p class="timeline-role" data-i18n="lizzRole">Emprendimiento · Diseño gráfico, branding, UX/UI y administración</p>
+              <p data-i18n="lizzDesc">Desarrollo integral de identidades visuales, piezas de comunicación, interfaces web y gestión de proyectos para clientes y emprendimientos.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2013—2026</div>
+            <div>
+              <h3 data-i18n="trainingJob">Capacitación en Robótica</h3>
+              <p class="timeline-role" data-i18n="trainingRole">Asistente de capacitación</p>
+              <p data-i18n="trainingDesc">Asistencia en capacitaciones en establecimientos educativos secundarios y universitarios de la provincia de Salta.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2020</div>
+            <div>
+              <h3>Güemes Conteiner</h3>
+              <p class="timeline-role" data-i18n="guemesRole">Diseño, publicidad y marketing · Gerencia y capacitación comercial</p>
+              <p data-i18n="guemesDesc">Diseño de planos y piezas de comunicación; gerencia y capacitación del departamento de ventas.</p>
+            </div>
+          </article>
+        </div>
+        <p class="experience-note" data-i18n="experienceNote">La trayectoria anterior incluye también tareas de diseño gráfico, administración, ventas y experiencia en hotelería.</p>
       </div>
     </section>
 
     <section class="section-wrap section-block" id="formacion">
-      <div class="section-heading"><p class="eyebrow">05 — <span data-i18n="educationEyebrow">FORMACIÓN</span></p><h2 data-i18n="educationTitle">Aprendizaje <em>continuo.</em></h2></div>
-      <div class="education-grid">
-        <article class="education-main"><span class="education-year">2026</span><span class="education-type" data-i18n="degreeType">TÍTULO FINALIZADO</span><h3 data-i18n="degreeTitle">Técnico Superior en Ciencia de Datos</h3><p>Instituto Técnico Superior Teclab</p><span class="education-accent">DATA SCIENCE</span></article>
-        <article class="education-card"><span class="education-year">2025</span><span class="education-type" data-i18n="intermediateType">TÍTULO INTERMEDIO</span><h3 data-i18n="intermediateTitle">Asistente de Análisis de Datos</h3><p>Instituto Técnico Superior Teclab</p></article>
-        <article class="education-card"><span class="education-year">2025—2026</span><span class="education-type">NASA</span><h3>Open Science in Action</h3><p data-i18n="nasaDesc">Formación y taller de Open Science.</p></article>
-        <article class="education-card"><span class="education-year">2015</span><span class="education-type" data-i18n="incompleteType">FORMACIÓN TERCIARIA · 3.er AÑO NO FINALIZADO</span><h3 data-i18n="hotelTitle">Técnico Superior en Hotelería</h3><p>EPAEH · Orientación a la Administración y Organización de Hoteles</p></article>
+      <div class="section-heading">
+        <h2 data-i18n="educationTitle">Aprendizaje <em>continuo.</em></h2>
       </div>
-      <div class="extra-learning"><span data-i18n="extraLearningLabel">FORMACIÓN COMPLEMENTARIA</span><p data-i18n="extraLearning">Global Game Jam: Narrativa Lúdica, Game Design y Transmedia (2025) · Operador de Informática para la Administración y Gestión (2016) · Diseño Web con WordPress (2016) · Marketing Web (2017) · Cursos de gestión, administración e inglés turístico.</p></div>
+      <div class="education-grid">
+        <article class="education-main glass-panel">
+          <span class="education-year">2026</span>
+          <span class="education-type" data-i18n="degreeType">TÍTULO FINALIZADO</span>
+          <h3 data-i18n="degreeTitle">Técnico Superior en Ciencia de Datos</h3>
+          <p>Instituto Técnico Superior Teclab</p>
+          <span class="education-accent">DATA SCIENCE</span>
+        </article>
+        <article class="education-card glass-panel">
+          <span class="education-year">2025</span>
+          <span class="education-type" data-i18n="intermediateType">TÍTULO INTERMEDIO</span>
+          <h3 data-i18n="intermediateTitle">Asistente de Análisis de Datos</h3>
+          <p>Instituto Técnico Superior Teclab</p>
+        </article>
+        <article class="education-card glass-panel">
+          <span class="education-year">2025—2026</span>
+          <span class="education-type">NASA</span>
+          <h3>Open Science in Action</h3>
+          <p data-i18n="nasaDesc">Formación, taller y comunidad de ciencia abierta.</p>
+        </article>
+        <article class="education-card glass-panel">
+          <span class="education-year">2015</span>
+          <span class="education-type" data-i18n="incompleteType">FORMACIÓN TERCIARIA · 3.er AÑO NO FINALIZADO</span>
+          <h3 data-i18n="hotelTitle">Técnico Superior en Hotelería</h3>
+          <p>EPAEH · Orientación a la Administración y Organización de Hoteles</p>
+        </article>
+      </div>
+      <div class="extra-learning glass-panel">
+        <span data-i18n="extraLearningLabel">FORMACIÓN COMPLEMENTARIA</span>
+        <p data-i18n="extraLearning">Grupos Bayesianos y Comunidades de Ciencia Abierta · Global Game Jam: Narrativa Lúdica, Game Design y Transmedia (2025) · Operador de Informática para la Administración y Gestión (2016) · Diseño Web con WordPress (2016) · Marketing Web (2017) · Cursos de gestión, administración e inglés turístico.</p>
+      </div>
     </section>
 
     <section class="contact-section" id="contacto">
       <div class="section-wrap contact-inner">
-        <div><p class="eyebrow">06 — <span data-i18n="contactEyebrow">CONTACTO</span></p><h2 data-i18n="contactTitle">¿Trabajamos<br><em>en algo interesante?</em></h2><p data-i18n="contactText">Estoy abierta a oportunidades laborales, colaboraciones y proyectos donde pueda aportar desde los datos, el desarrollo y el diseño.</p></div>
-        <div class="contact-links">
+        <div>
+          <h2 data-i18n="contactTitle">¿Trabajamos<br><em>en algo interesante?</em></h2>
+          <p data-i18n="contactText">Estoy abierta a oportunidades laborales, colaboraciones y proyectos donde pueda aportar desde la ciencia de datos, el desarrollo de software, el diseño y la gestión.</p>
+        </div>
+        <div class="contact-links glass-panel">
           <a class="contact-email" href="mailto:ae.gomory@gmail.com">ae.gomory@gmail.com <span>↗</span></a>
           <a href="https://github.com/ElizabethGomory" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
           <a href="https://orcid.org/0009-0003-0498-7658" target="_blank" rel="noreferrer">ORCID <span>↗</span></a>
@@ -184,7 +386,35 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="section-wrap footer-inner"><a class="brand" href="#inicio"><span>AEG</span><i>.</i></a><span data-i18n="footerText">Portfolio profesional · Analía Elizabeth Gomory</span><a href="#inicio" data-i18n="backTop">Volver arriba ↑</a></div></footer>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="brand" href="#inicio"><span>AEG</span><i>.</i></a>
+      <span data-i18n="footerText">Portfolio profesional · Analía Elizabeth Gomory</span>
+      <a href="#inicio" data-i18n="backTop">Volver arriba ↑</a>
+    </div>
+  </footer>
+  <div id="galleryModal" class="gallery-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="gallery-window">
+      <div class="gallery-header">
+        <div>
+          <h3 id="modalTitle"></h3>
+          <p id="modalCounter" class="gallery-counter"></p>
+        </div>
+        <button type="button" id="closeModalBtn" class="gallery-close" aria-label="Cerrar galería">✕</button>
+      </div>
+      <div class="gallery-stage">
+        <button type="button" id="prevImgBtn" class="gallery-nav previous" aria-label="Imagen anterior">‹</button>
+        <figure class="gallery-figure">
+          <img id="modalImage" src="" alt="">
+          <figcaption id="modalCaption"></figcaption>
+        </figure>
+        <button type="button" id="nextImgBtn" class="gallery-nav next" aria-label="Imagen siguiente">›</button>
+        <p id="galleryEmptyState" class="gallery-empty" hidden></p>
+      </div>
+      <div id="modalThumbs" class="gallery-thumbnails"></div>
+    </div>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
