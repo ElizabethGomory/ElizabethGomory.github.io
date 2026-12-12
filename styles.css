@@ -81,7 +81,7 @@ a {
 }
 
 .section-wrap {
-  width: min(1160px, calc(100% - 64px));
+  width: min(1380px, 92%);
   margin-inline: auto;
 }
 
@@ -98,7 +98,7 @@ a {
 /* Header */
 .site-header {
   height: 76px;
-  padding: 0 max(32px, calc((100vw - 1160px) / 2));
+  padding: 0 max(32px, calc((100vw - 1380px) / 2));
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -113,15 +113,22 @@ a {
 
 .brand {
   font-family: var(--font-display);
+  display: inline-flex;
   font-weight: 800;
   font-size: 24px;
   letter-spacing: -1.4px;
   color: var(--text-primary);
+  transition: color 0.2s ease, text-shadow 0.2s ease;
 }
 
 .brand i {
-  color: var(--orange);
+  color: inherit;
   font-style: normal;
+}
+
+.brand:hover {
+  color: var(--text-primary);
+  text-shadow: 0 0 18px rgba(255, 107, 44, 0.55);
 }
 
 .main-nav {
@@ -139,7 +146,7 @@ a {
 
 .main-nav a:hover,
 .site-footer a:hover {
-  color: var(--orange);
+  color: var(--text-primary);
 }
 
 .lang-switch {
@@ -150,7 +157,7 @@ a {
   font: 700 11px var(--font-body);
   letter-spacing: 0.08em;
   cursor: pointer;
-  color: var(--orange);
+  color: var(--text-primary);
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
@@ -268,6 +275,7 @@ h1 span {
 
 .button-primary:hover {
   background: var(--orange-bright);
+  color: #FFFFFF;
 }
 
 .button-quiet {
@@ -350,7 +358,7 @@ h1 span {
 }
 
 .caption-mark {
-  color: var(--orange);
+  color: var(--text-secondary);
   font-size: 16px;
 }
 
@@ -374,7 +382,7 @@ h1 span {
 }
 
 .strip-symbol {
-  color: var(--orange);
+  color: var(--text-secondary);
   font-size: 20px;
 }
 
@@ -511,7 +519,7 @@ h1 span {
 
 .skill-icon {
   font-size: 24px;
-  color: var(--orange);
+  color: var(--text-secondary);
 }
 
 .skill-card h3 {
@@ -539,7 +547,7 @@ h1 span {
 }
 
 .skill-list span {
-  color: var(--orange);
+  color: var(--text-muted);
   padding: 0 3px;
 }
 
@@ -888,7 +896,7 @@ h1 span {
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.13em;
-  color: var(--orange);
+  color: var(--text-secondary);
 }
 
 .project-status {
@@ -974,7 +982,7 @@ h1 span {
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.13em;
-  color: var(--orange);
+  color: var(--text-secondary);
   margin-bottom: 12px;
 }
 
@@ -1010,7 +1018,7 @@ h1 span {
 .timeline-date {
   font-size: 12px;
   font-weight: 700;
-  color: var(--orange);
+  color: var(--text-secondary);
   letter-spacing: 0.08em;
   padding-top: 4px;
 }
@@ -1059,7 +1067,7 @@ h1 span {
 .education-year {
   font-size: 12px;
   font-weight: 700;
-  color: var(--orange);
+  color: var(--text-secondary);
   display: block;
   margin-bottom: 16px;
 }
@@ -1074,7 +1082,7 @@ h1 span {
 }
 
 .education-main .education-type {
-  color: var(--orange-bright);
+  color: var(--text-muted);
 }
 
 .education-main h3,
@@ -1115,7 +1123,7 @@ h1 span {
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.12em;
-  color: var(--orange);
+  color: var(--text-secondary);
 }
 
 .extra-learning p {
@@ -1181,7 +1189,7 @@ h1 span {
 }
 
 .contact-links a span {
-  color: var(--orange);
+  color: var(--text-secondary);
   font-size: 16px;
 }
 
@@ -1208,11 +1216,6 @@ h1 span {
 
 .footer-inner .brand {
   color: var(--text-primary);
-}
-
-.footer-inner > a:last-child {
-  color: var(--text-secondary);
-  font-weight: 600;
 }
 
 .menu-open {
@@ -1418,7 +1421,7 @@ h1 span {
 
 .site-header .site-container {
   width: 100%;
-  max-width: 1160px;
+  max-width: 1380px;
   padding-inline: 0;
 }
 
